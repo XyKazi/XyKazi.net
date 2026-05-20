@@ -7,9 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Gaming Portfolio | Achievement Hunter',
-  description: 'Showcasing my gaming achievements, completionist stats, and Steam profile',
-  generator: 'v0.app',
+  title: 'Gaming Portfolio | XyKazi',
+  description: 'Showcasing my gaming achievements, completionist stats, and Steam profile. Competitive gamer and casual player alike.',
   icons: {
     icon: [{ url: '/favicon.gif', type: 'image/gif' }],
     shortcut: '/favicon.gif',
